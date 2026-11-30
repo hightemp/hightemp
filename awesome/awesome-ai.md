@@ -296,6 +296,7 @@
 - https://github.com/daodao97/chatmcp
 - https://github.com/nanbingxyz/5ire
 - AnythingLLM — приватная альтернатива ChatGPT, предлагающая бесплатную платформу для взаимодействия с различными форматами данных и ИИ-агентами, работающую без утечек данных и поддерживающую совместную работу. https://anythingllm.com/
+- Jan — настольный ИИ-чат с открытым исходным кодом. Позволяет запускать модели локально и подключать облачные модели через API. https://www.jan.ai/
 - https://lite.koboldai.net/
 - https://github.com/josephgodwinkimani/openrouter-web
 - https://docs.openwebui.com/
