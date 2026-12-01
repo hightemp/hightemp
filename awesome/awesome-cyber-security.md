@@ -371,6 +371,8 @@
 
 ### Статьи
 
+- Криптография
+    - Post-AI Cryptography: What to Do If an AI Breaks RSA — разбор последствий возможной компрометации RSA для TLS и цифровых подписей. Описывает проверку заявлений о взломе, инвентаризацию ключей и подготовку к переходу на гибридный постквантовый обмен ключами. https://piszczek.pl/blog/post-ai-cryptography
 - Промпт-инъекции
     - Defending LLM applications against Unicode character smuggling — разбор AWS об очистке запросов от символов блока Unicode Tags. Есть примеры на Java и Python, особенности обработки суррогатных пар в UTF-16 и ограничения фильтрации для некоторых эмодзи. https://aws.amazon.com/blogs/security/defending-llm-applications-against-unicode-character-smuggling/
     - LLM Prompt Injection Prevention Cheat Sheet — рекомендации OWASP по проверке ввода, очистке текста перед передачей модели, обработке внешних данных и ограничению прав на вызов инструментов. Объясняется, почему проверка очищенной копии не защищает модель, если ей передают исходную строку. https://cheatsheetseries.owasp.org/cheatsheets/LLM_Prompt_Injection_Prevention_Cheat_Sheet.html
