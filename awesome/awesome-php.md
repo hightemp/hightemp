@@ -397,6 +397,9 @@ vendor/bin/phpqt-install
       - PHP 8.2: Что нового? https://wrp.ru/statii/php-8-2-chto-novogo/
       - Обзор PHP 8.2: нововведения, устаревшие функции и исправления багов https://zomro.com/rus/blog/articles/562-php-82-preview-new-features-deprecations-and-bug-fixes
       - Депрекации в грядущем PHP 8.2, о которых вам следует знать https://habr.com/ru/companies/otus/articles/678176/
+  - Миграция между версиями PHP
+    - PHP 7.4 to PHP 8.4: what this upgrade really involves — опыт обновления легаси-проектов. Автор показывает, как искать блокирующие зависимости Composer, исправлять код с Rector и выявлять изменения поведения тестами на обеих версиях PHP. https://timrutte.de/en/blog/php-7-4-to-php-8-4/
+    - PHP Breaking Changes by Version — обзор несовместимых изменений и устаревших возможностей при переходах с PHP 8.2 до 8.6. Для каждого перехода указано, какие вызовы, конструкции и настройки искать перед обновлением. https://shakewell.agency/blog/php-breaking-changes-by-version/
   - Основное
     - Learning the PHP lifecycle https://www.phpinternalsbook.com/php7/extensions_design/php_lifecycle.html
     - PHP под капотом: как работает генерация случайных чисел https://habr.com/ru/articles/896650/
