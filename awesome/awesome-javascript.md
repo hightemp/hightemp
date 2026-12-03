@@ -101,6 +101,7 @@
 
 ### Полезные ссылки
 
+- Релизы Node.js — официальная таблица версий, статусов веток и сроков поддержки. https://nodejs.org/en/about/previous-releases
 - Сайт о регулярных выражениях https://www.regular-expressions.info/tutorial.html
 - https://www.patterns.dev/
 - Структуры данных и алгоритмы на JavaScript https://github.com/harryheman/algorithms-data-structures
@@ -161,9 +162,22 @@
 ### Мануалы
 
 - Nodejs
+  - Система модулей
+    - Modules: Packages — как `package.json` с полем `type` и расширения `.mjs` и `.cjs` определяют формат модуля в Node.js. https://nodejs.org/api/packages.html#type
+  - Event loop
+    - When to use `queueMicrotask()` vs. `process.nextTick()` — две очереди и примеры разного порядка их обработки на верхнем уровне CommonJS и ES-модуля. https://nodejs.org/api/process.html#when-to-use-queuemicrotask-vs-processnexttick
+  - Worker Threads
+    - Worker threads — API рабочих потоков для выполнения JavaScript-вычислений на отдельных потоках, включая создание воркеров и передачу сообщений. https://nodejs.org/api/worker_threads.html
   - Фреймворки
     - AdonisJS
       - Учебник AdonisJS — русскоязычная онлайн-книга из тематических глав по фреймворку: от маршрутизации, HTTP и Lucid ORM до тестирования, безопасности и развёртывания. Неофициальный источник; сверяйте примеры с версией AdonisJS, которую используете. https://nweb42.com/books/adonisjs/
+    - Express
+      - Basic routing — маршруты Express по HTTP-методу и пути, обработчики запроса и ответа. https://expressjs.com/en/starter/basic-routing/
+      - Using middleware — подключение промежуточных обработчиков к приложению и роутеру, порядок выполнения и встроенный `express.json()`. https://expressjs.com/en/guide/using-middleware/
+      - Error Handling — обработчики ошибок Express и передача отклонённых промисов из `async`-маршрутов в обработчик ошибок в Express 5. https://expressjs.com/en/guide/error-handling/
+  - node-postgres
+    - Queries — параметризованные запросы к PostgreSQL с передачей значений отдельно от текста SQL. https://node-postgres.com/features/queries
+    - Pooling — работа с пулом подключений PostgreSQL, выбор между `pool.query()` и выделенным клиентом и возврат клиента в пул. https://node-postgres.com/features/pooling
 
 ### Статьи
 
@@ -195,6 +209,8 @@
     - Memory Life Cycle in JS(Heap, Stack, Call Stack, String Pool) https://pashazade-nazar.medium.com/memory-life-cycle-heap-stack-call-stack-string-pool-bba2569524cb
     - 🚀 Visualizing memory management in V8 Engine (JavaScript, NodeJS, Deno, WebAssembly) https://deepu.tech/memory-management-in-v8/
     - Основы управления памятью в JavaScript: как это работает и какие проблемы могут возникнуть https://habr.com/ru/companies/skillbox/articles/554018/
+  - Асинхронность
+    - Async/await — как асинхронная функция возвращает промис, что делает `await` и как обрабатывать ошибки через `try/catch`. https://learn.javascript.ru/async-await
   - Системы модулей
     - Приёмы работы с модулями https://imnotgenius.com/6-priyomy-raboty-s-modulyami/
     - Модули — amd, cjs, esm и umd https://medium.com/@z4o4z/%D0%BC%D0%BE%D0%B4%D1%83%D0%BB%D0%B8-amd-cjs-esm-%D0%B8-umd-dff38c267117
@@ -218,7 +234,6 @@
     - Node.js Performance: Loops https://bhdouglass.com/blog/nodejs-performance-loops/
     - Performant Game Loops in JavaScript https://www.aleksandrhovhannisyan.com/blog/javascript-game-loop/
   - Event loop; Цикл событий
-    - The Event Loop Explained https://www.thenodebook.com/node-arch/event-loop-intro#the-single-threaded-model
     - Javascript Event Loop: Explained https://medium.com/@takeshisuz57/javascript-event-loop-explained-4ea04c697244
     - Understanding the Event Loop in JavaScript: A Comprehensive Guide https://learncodecamp.net/event-loop-in-javascript/
     - What is JavaScript Concurrency and a Deep Dive into the Event Loop, Async Operations, and Real-World Examples https://www.mbloging.com/post/mastering-javascript-concurrency-a-deep-dive-into-the-event-loop-async-operations-and-real-world
@@ -251,13 +266,12 @@
     - Boosting Node.js Throughput with setImmediate https://dev.to/rajajaganathan/boosting-nodejs-throughput-with-setimmediate-9ba
     - Understanding setImmediate() https://nodejs.org/en/learn/asynchronous-work/understanding-setimmediate
   - Worker Threads
-    - Node.js v25.8.1 documentation https://nodejs.org/api/worker_threads.html
     - Node.js multithreading with worker threads series: worker_threads tutorial https://snyk.io/blog/node-js-multithreading-with-worker-threads/
     - Node.js Worker Threads Module https://www.w3schools.com/nodejs/nodejs_worker_threads.asp
     - Node.js Worker Threads Explained (Without the Headache) https://last9.io/blog/understanding-worker-threads-in-node-js/
     - Multithreading in Node.js with worker threads https://blog.logrocket.com/multithreading-node-js-worker-threads/
   - libuv
-    - Design overview https://iks.cs.ovgu.de/~elkner/tmp/ph/design.html
+    - Design overview — обзор архитектуры libuv, включая цикл обработки событий, сетевой ввод-вывод и пул потоков для файловых операций. https://docs.libuv.org/en/v1.x/design.html
     - libuv internals и как эта библиотека интегрирована в Node.js https://varyous-simbir.blogspot.com/2019/06/libuv-internals-nodejs.html
     - Событийный цикл, библиотека libUV https://imnotgenius.com/21-sobytijnyj-tsikl-biblioteka-libuv/
     - Understanding the Thread Pool and libuv in Node.js https://shiftasia.com/community/understanding-the-thread-pool-and-libuv-in-node-js/
@@ -278,12 +292,25 @@
     - Исправить проблемы с памятью https://developer.chrome.com/docs/devtools/memory-problems?hl=ru
     - Taming The Unicorn: Easing JavaScript Memory Profiling In Chrome DevTools https://addyosmani.com/blog/taming-the-unicorn-easing-javascript-memory-profiling-in-devtools/
 - Node.js
+  - Основное
+    - Introduction to Node.js — первый HTTP-сервер на `node:http`, объекты запроса и ответа и отправка простого ответа. Есть варианты на CommonJS и ESM. https://nodejs.org/learn/getting-started/introduction-to-nodejs
+  - npm
+    - An introduction to the npm package manager — установка зависимостей, `package.json` и запуск скриптов проекта. https://nodejs.org/learn/getting-started/an-introduction-to-the-npm-package-manager
+  - Архитектура
+    - Что такое Node.js: архитектура среды выполнения, V8 и libuv — роли V8, нативных биндингов и libuv, устройство асинхронного файлового и сетевого ввода-вывода. https://nodejsdev.ru/nodebook/node-arch/what-is-nodejs/
+  - Event loop
+    - The Node.js Event Loop — фазы цикла, таймеры, `setImmediate()` и `process.nextTick()`. Поясняет изменения в обработке таймеров с Node.js 20. https://nodejs.org/learn/asynchronous-work/event-loop-timers-and-nexttick
+    - Event loop Node.js — глава The Node Book о фазах `timers`, `poll` и `check`, очередях микрозадач и роли libuv. [Русский перевод](https://nodejsdev.ru/nodebook/node-arch/event-loop-intro/) · [Оригинал](https://www.thenodebook.com/node-arch/event-loop-intro#the-single-threaded-model)
+    - Don't Block the Event Loop (or the Worker Pool) — какие операции занимают основной поток или пул libuv и как это влияет на обработку параллельных запросов. https://nodejs.org/learn/asynchronous-work/dont-block-the-event-loop
+  - Файловый ввод-вывод
+    - Reading files with Node.js — чтение файлов через callback, `node:fs/promises` и синхронные операции. Поясняет, когда для большого файла нужен поток. https://nodejs.org/learn/manipulating-files/reading-files-with-nodejs
   - URLPattern API
     - URLPattern API как «роутер без фреймворка» (браузер + Node 24) https://habr.com/ru/companies/otus/articles/950140/
   - Debug
     - Debugging Node.js with Chrome DevTools https://medium.com/@paul_irish/debugging-node-js-nightlies-with-chrome-devtools-7c4a1b95ae27
   - Stream
     - Ментальная модель потоков в Node.js https://habr.com/ru/companies/timeweb/articles/854330/
+    - Backpressuring in Streams — как поток замедляет отправителя, когда получатель обрабатывает данные медленнее. Есть примеры `pipeline()` и обработки больших файлов. https://nodejs.org/learn/modules/backpressuring-in-streams
   - ESM
     - Как использовать ESM в браузере и в Node.js https://webdevblog.ru/kak-ispolzovat-esm-v-brauzere-i-v-node-js/
   - CommonJS
@@ -467,6 +494,8 @@
   - Остальное
     - Pongo - Mongo but on Postgres and with strong consistency benefits https://event-driven.io/en/introducting_pongo/
 - Тестирование
+  - node:test
+    - Discovering Node.js's test runner — введение во встроенный тестовый раннер, примеры тестов и запуск командой `node --test`. https://nodejs.org/learn/test-runner/introduction
   - Jest
     - Основное
       - Тестирование JavaScript кода с Jest для чайников. Часть 1 https://habr.com/ru/articles/502302/
