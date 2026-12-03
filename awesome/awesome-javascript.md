@@ -294,6 +294,7 @@
 - Node.js
   - Основное
     - Introduction to Node.js — первый HTTP-сервер на `node:http`, объекты запроса и ответа и отправка простого ответа. Есть варианты на CommonJS и ESM. https://nodejs.org/learn/getting-started/introduction-to-nodejs
+    - Node.js с нуля: модули, npm и первый сервер — практический урок по `package.json`, ES-модулям, `node:fs/promises` и запуску HTTP-сервера на `node:http`. https://courses.interlab.app/courses/nodejs/nodejs-osnovy
   - npm
     - An introduction to the npm package manager — установка зависимостей, `package.json` и запуск скриптов проекта. https://nodejs.org/learn/getting-started/an-introduction-to-the-npm-package-manager
   - Архитектура
@@ -301,9 +302,15 @@
   - Event loop
     - The Node.js Event Loop — фазы цикла, таймеры, `setImmediate()` и `process.nextTick()`. Поясняет изменения в обработке таймеров с Node.js 20. https://nodejs.org/learn/asynchronous-work/event-loop-timers-and-nexttick
     - Event loop Node.js — глава The Node Book о фазах `timers`, `poll` и `check`, очередях микрозадач и роли libuv. [Русский перевод](https://nodejsdev.ru/nodebook/node-arch/event-loop-intro/) · [Оригинал](https://www.thenodebook.com/node-arch/event-loop-intro#the-single-threaded-model)
+    - Микрозадачи промисов в Node.js — порядок выполнения `process.nextTick()`, `queueMicrotask()` и обработчиков промисов. Примеры показывают разницу между CommonJS и ESM. https://nodejsdev.ru/nodebook/async-patterns/promises-microtasks/
     - Don't Block the Event Loop (or the Worker Pool) — какие операции занимают основной поток или пул libuv и как это влияет на обработку параллельных запросов. https://nodejs.org/learn/asynchronous-work/dont-block-the-event-loop
   - Файловый ввод-вывод
     - Reading files with Node.js — чтение файлов через callback, `node:fs/promises` и синхронные операции. Поясняет, когда для большого файла нужен поток. https://nodejs.org/learn/manipulating-files/reading-files-with-nodejs
+    - Файловый ввод-вывод в Node.js — как `readFile()` передаёт работу в пул потоков libuv и получает результат. Также разбираются запись файлов, потоки и `fsync()`. https://nodejsdev.ru/nodebook/file-system/reading-writing-files/
+  - Сетевой ввод-вывод
+    - Путь запроса в Node.js — как клиентский запрос проходит через DNS, TCP и сокеты и как уведомление от ОС доходит до колбэка Node.js. https://nodejsdev.ru/nodebook/networking/request-path-client-process/
+  - PostgreSQL
+    - Практикум по PostgreSQL в Node.js — перенос API заявок из памяти в БД, разделение кода на контроллер, сервис и репозиторий. Примеры транзакции и частичного уникального индекса при одновременных запросах. https://courses.interlab.app/courses/nodejs/node-leads-postgres-sloi
   - URLPattern API
     - URLPattern API как «роутер без фреймворка» (браузер + Node 24) https://habr.com/ru/companies/otus/articles/950140/
   - Debug
@@ -392,6 +399,7 @@
       - Управление версиями Node.js и NPM с помощью NVM https://habr.com/ru/companies/timeweb/articles/541452/
 - Express; expressjs
   - Пример проекта
+    - REST API на Express 5 — пошаговая реализация CRUD с валидацией Zod, единым обработчиком ошибок и HTTP-тестами на `node:test` и Supertest. https://courses.interlab.app/courses/nodejs/express-rest-api
     - How to set up TypeScript with Node.js and Express https://blog.logrocket.com/express-typescript-node/
     - Создание интернет-магазина на Node.js с нуля. Часть 2: Бэкенд — туториал по REST API интернет-магазина на Express, MongoDB и Mongoose: модели данных, CRUD-контроллеры, маршруты и обработка заказов. https://timeweb.cloud/tutorials/nodejs/sozdanie-internet-magazina-na-node-js-s-nulya-chast-2-backend
   - Структура проекта
