@@ -295,6 +295,7 @@
   - Основное
     - Introduction to Node.js — первый HTTP-сервер на `node:http`, объекты запроса и ответа и отправка простого ответа. Есть варианты на CommonJS и ESM. https://nodejs.org/learn/getting-started/introduction-to-nodejs
     - Node.js с нуля: модули, npm и первый сервер — практический урок по `package.json`, ES-модулям, `node:fs/promises` и запуску HTTP-сервера на `node:http`. https://courses.interlab.app/courses/nodejs/nodejs-osnovy
+    - Паттерны современного Node.js (2025) — примеры ES-модулей, встроенного `fetch`, тестов на `node:test`, режима `--watch` и загрузки `.env`. https://habr.com/ru/articles/933702/
   - npm
     - An introduction to the npm package manager — установка зависимостей, `package.json` и запуск скриптов проекта. https://nodejs.org/learn/getting-started/an-introduction-to-the-npm-package-manager
   - Архитектура
@@ -302,8 +303,11 @@
   - Event loop
     - The Node.js Event Loop — фазы цикла, таймеры, `setImmediate()` и `process.nextTick()`. Поясняет изменения в обработке таймеров с Node.js 20. https://nodejs.org/learn/asynchronous-work/event-loop-timers-and-nexttick
     - Event loop Node.js — глава The Node Book о фазах `timers`, `poll` и `check`, очередях микрозадач и роли libuv. [Русский перевод](https://nodejsdev.ru/nodebook/node-arch/event-loop-intro/) · [Оригинал](https://www.thenodebook.com/node-arch/event-loop-intro#the-single-threaded-model)
+    - Как работает Node.js — разбор фаз event loop, колбэков, очередей и роли libuv в файловом и сетевом вводе-выводе. При проверке порядка `process.nextTick()` и микрозадач на верхнем уровне учитывайте формат модуля (CommonJS или ESM). https://habr.com/ru/companies/timeweb/articles/910514/
     - Микрозадачи промисов в Node.js — порядок выполнения `process.nextTick()`, `queueMicrotask()` и обработчиков промисов. Примеры показывают разницу между CommonJS и ESM. https://nodejsdev.ru/nodebook/async-patterns/promises-microtasks/
     - Don't Block the Event Loop (or the Worker Pool) — какие операции занимают основной поток или пул libuv и как это влияет на обработку параллельных запросов. https://nodejs.org/learn/asynchronous-work/dont-block-the-event-loop
+  - Практикумы
+    - 24 главы, два языка и живой Event Loop: как я собрал с Codex лабораторию по backend-разработке — разбор Runtime Lab с экспериментами по очередям колбэков, блокировке основного потока, Worker Threads и пулу libuv. [Хабр](https://habr.com/ru/articles/1068238/) · [Копия статьи](https://savepearlharbor.com/?p=490261) · [Код лаборатории](https://github.com/imbadattitles/Node-Loop-Lab)
   - Файловый ввод-вывод
     - Reading files with Node.js — чтение файлов через callback, `node:fs/promises` и синхронные операции. Поясняет, когда для большого файла нужен поток. https://nodejs.org/learn/manipulating-files/reading-files-with-nodejs
     - Файловый ввод-вывод в Node.js — как `readFile()` передаёт работу в пул потоков libuv и получает результат. Также разбираются запись файлов, потоки и `fsync()`. https://nodejsdev.ru/nodebook/file-system/reading-writing-files/
