@@ -184,6 +184,7 @@
 ### Курсы
 
 - Мастерство разработки эксплойтов и переполнение буфера — курс уровня OSCP по разработке реальных эксплойтов с нуля: переполнение буфера, контроль EIP, выполнение shellcode, egghunter, плохие символы, обход ASLR/DEP, ROP-цепочки, запуск Meterpreter и пошаговые практики на SLMail, Crossfire и Vulnserver с Immunity Debugger, GDB-PEDA и Kali Linux. https://drive.google.com/drive/folders/1szf2vgueGvSWCUcd0-LHQp2sAuvE9nLd
+- Learn Cybersecurity for Back-end Developers — бесплатный курс freeCodeCamp: изучает распространённые уязвимости из OWASP Top 10 (в т.ч. injection, XSS, аутентификация и др.), threat modeling, input validation, rate limiting и ещё факторы безопасности, которые нужно учитывать при разработке бэкенда сайта; для back-end разработчиков. https://www.freecodecamp.org/news/learn-cybersecurity-for-back-end-developers/
 
 ### Книги
 
