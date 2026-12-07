@@ -26,6 +26,14 @@
 
 - PROTEI SCP
     - Узел PROTEI SCP. Руководство администратора — архитектура узла управления услугами, конфигурация и эксплуатация. На страницах 17–19 показан обмен между SCP и Service Broker по HTTP/JSON, включая диаграмму запроса `IDP`. https://protei.ru/sites/default/files/2020-10/RP_PROTEI_SCP_2020.pdf
+    - CAMEL_GateWay (2017) — руководство по платформе CAMEL из состава ИП «ПРОТЕЙ». Описывает конфигурацию SIGTRAN, маршрутизацию SCCP и журналирование. https://protei.ru/sites/default/files/2020-09/CAMEL_GW.user_guides.pdf
+- PROTEI Service Builder
+    - Protei Service Builder Web — руководство по созданию сценариев услуг. На страницах 75–79 разобрана работа с HTTP-запросами в сценариях, а на странице 199 описаны `HttpRequestBody` и `HttpSessionID`. https://protei.ru/sites/default/files/2024-10/Protei_SB_webuser_guide_2024.pdf
+
+### Технические описания
+
+- ИП «ПРОТЕЙ»
+    - ИП «ПРОТЕЙ». Описание функциональных характеристик — состав платформы и возможности её подсистем. В § 3.1 описаны функции PROTEI SCP, включая обработку вызовов, тарификацию и формирование CDR. https://protei.ru/sites/default/files/2023-10/Functions_PROTEI_IP_2023.pdf
 
 ### Примеры трафика
 
