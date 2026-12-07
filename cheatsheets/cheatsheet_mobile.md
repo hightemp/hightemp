@@ -175,7 +175,8 @@ MSISDN, как и [IMSI](https://ru.wikipedia.org/wiki/IMSI "IMSI"), может
 ### SCP
 
 Service Control Point — _узел управления_ услугами
-https://protei.ru/sites/default/files/2020-10/RP_PROTEI_SCP_2020.pdf
+
+[Руководство администратора PROTEI SCP](../awesome/awesome-telecom.md#мануалы)
 
 Узел управления вызовами
 
