@@ -82,6 +82,10 @@
 - BugScanner — модульный высокопроизводительный сканер и фреймворк для разведки (recon) и автоматизированной оценки веб-уязвимостей для bug bounty и red team: глубокое обнаружение субдоменов, активное TCP-фингерпринтингирование, контекстно-зависимый движок проверки уязвимостей (SQLi, XSS, SSRF, CORS, IDOR, JWT, open redirect, business logic) с адаптивным rate limiting и обходом WAF. https://github.com/eldarshiraliyev/BugScanner
 - PwnEye — оффенсив-тул на Python для работы с IP-камерами (ONVIF + RTSP): обнаружение камер, тестирование аутентификации, сбор метаданных, стрим, «дефейс», управление движением и интерактивный shell через ONVIF. Использовать только против устройств, на которые есть разрешение. https://github.com/Hackerest/pwneye https://hackers-arise.com/camera-hacking-using-pwneye-to-compromise-ip-cameras/
 
+### Определение веб-технологий
+
+- WhatWeb — утилита на Ruby для инвентаризации веб-стека. По HTTP-заголовкам и содержимому страниц определяет CMS, веб-серверы, фреймворки и JavaScript-библиотеки. Использует плагины и поддерживает отчёты в JSON. https://github.com/urbanadventurer/whatweb
+
 ### Сетевая безопасность
 
 - Контроль доступа к портам
