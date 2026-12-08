@@ -556,6 +556,8 @@
     - Winston logger https://nweb42.com/books/koa-js/winston-logger/
     - A Complete Guide to Winston Logging in Node.js https://betterstack.com/community/guides/logging/how-to-install-setup-and-use-winston-and-morgan-to-log-node-js-applications/
 - Архитектура
+  - Virtual DOM
+    - Virtual DOM: что я понял после сотен проведенных собеседований — на примере кнопки объясняет, как строить интерфейс из состояния, сравнивать версии виртуального дерева и применять изменения к DOM. https://habr.com/ru/articles/1004312/
   - Остальное
     - Как мы приготовили Feature-Sliced Design в VK https://habr.com/ru/companies/vk/articles/831148/
     - Feature-Sliced Design: The Best Frontend Architecture https://dev.to/m_midas/feature-sliced-design-the-best-frontend-architecture-4noj
