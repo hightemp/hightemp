@@ -1672,6 +1672,7 @@ https://arxiv.org/pdf/2411.08804v1
         - Оптимизируем дообучение LLM: теория + гайд — обзор prefix-tuning, prompt-tuning, P-tuning и LoRA с реализациями на PyTorch и PEFT, а также практический пайплайн дообучения Llama 3.2 3B через Transformers и Unsloth. https://habr.com/ru/articles/860892/
     - Прикладные кейсы дообучения моделей
         - Fine-tune Qwen3 Embeddings для классификации категорий товаров — практический LoRA-кейс на корпусе Web Data Commons: подготовка данных, дообучение Qwen3-Embedding 0.6B для шести товарных категорий, оценка по macro-F1 и accuracy и замеры инференса на GPU. https://habr.com/ru/articles/944520/
+        - Дообучаем Qwen 3.8 122B на 16 ГБ VRAM: SFT и DPO в Strata — снятие активаций замороженной модели с помощью Strata на GPU с 16 ГБ VRAM, обучение выходного модуля `output_hc` на CPU и откат изменений в пакете модели. https://habr.com/ru/articles/1110182/
     - Обучение с подкреплением (Reinforcement Learning)
         - Как мы готовим RL для Alignment в больших языковых моделях: опыт команды YandexGPT https://habr.com/ru/companies/yandex/articles/817391/
     - Alignment, sycophancy и steering
@@ -1812,6 +1813,14 @@ https://arxiv.org/pdf/2411.08804v1
             - Практические руководства
                 - Параметры запуска и генерации в llama.cpp — настройка параллелизма, размеров батчей, распределения тензоров и спекулятивного декодирования в `llama-server`. Есть разбор сэмплирования и штрафов за повторы. https://obnimorda.ru/guides/llamacpp/config/
                 - llama.cpp: как установить и запустить модель (ITOQ, 2026) — запуск GGUF-модели через CLI и сервер, настройка контекста и выгрузки слоёв на GPU. Описано, как уменьшить потребление видеопамяти через квантование KV-кэша. https://itoq.ru/blog/llama-cpp-kak-ustanovit-i-zapustit-model
+        - Strata
+            - Обзоры
+                - Strata: большие модели на обычной видеокарте — как движок размещает экспертов в VRAM и ОЗУ. Есть таблица требований к памяти для моделей и инструкция по установке. https://llmdoma.ru/engines/strata/
+                - Strata: как запускать большие AI-модели на обычных видеокартах — обзор распределения частей модели между видеопамятью, ОЗУ и SSD, локального OpenAI-совместимого API и установки на Windows и Linux. https://vc.ru/ai/3178858-strata-zapusk-bolshikh-modeley-ii-na-obychnykh-videokartakh
+            - Практические руководства
+                - Запуск Qwen3.8-Flash-Next локально с помощью Strata — терминальный запуск 3-битной модели на ПК с 64 ГБ ОЗУ и RTX 5090. Показаны проверка локального API и подключение Claude Code и OpenCode через `strata connect`. https://glukhov.org/ru/llm-hosting/strata/strata-qwen3-8-flash-next-quickstart/
+                - У нас есть Claude дома — заметка о том, как я делал быструю и дешёвую локальную LLM — опыт установки Strata Desktop, выбора квантования для 16 ГБ VRAM и 64 ГБ ОЗУ и подключения OpenCode. Есть примеры работы на проектах автора. https://habr.com/ru/companies/ruvds/articles/1106678/
+                - Локальное программирование с ИИ на GPU 16 ГБ: Strata, OpenCode и Qwen3.8 — настройка OpenCode для работы с Qwen3.8-Flash-Next `IQ3_S` через локальный API Strata при контексте в 65 536 токенов. https://ru.simeononsecurity.com/articles/strata-opencode-local-coding-agent-16gb/
         - Распределённый инференс
             - Как запустить локально LLM, если её веса не помещаются в память — практический разбор послойного распределения инференса между компьютерами в локальной сети: объясняет зависимость генерации от пропускной способности памяти, небольшой объём межузловых передач, настройку `llama.cpp` RPC с `GGML_RPC` и автоматическое объединение узлов через EXO. https://habr.com/ru/articles/904172/
     - Протоколы и Интеграция (Protocols & Integration)
