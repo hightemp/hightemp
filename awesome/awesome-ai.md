@@ -219,7 +219,7 @@
 - https://github.com/ivanfioravanti/chatbot-ollama
 - https://github.com/mckaywrigley/chatbot-ui
 - https://github.com/jakobhoeg/nextjs-ollama-llm-ui
-- https://github.com/open-webui/open-webui (есть поддержка deepseek-r1)
+- Open WebUI — самостоятельно разворачиваемый веб-интерфейс для чата с LLM. Подключает модели через Ollama, включая DeepSeek-R1, и OpenAI-совместимые API, поддерживает базы знаний для RAG. https://github.com/open-webui/open-webui · [Документация](https://docs.openwebui.com/)
 - https://github.com/albinvar/ollama-webui
 - SillyTavern — локально устанавливаемый интерфейс для продвинутой работы с LLM: подключается к KoboldAI, OpenAI, OpenRouter, Claude, Mistral и другим API, поддерживает персонажей и lorebooks, Visual Novel Mode, расширенную настройку промптов, TTS, автоперевод, генерацию изображений через Automatic1111 и ComfyUI, мобильную раскладку и сторонние расширения. https://github.com/SillyTavern/SillyTavern
 
@@ -295,11 +295,10 @@
 
 - https://github.com/daodao97/chatmcp
 - https://github.com/nanbingxyz/5ire
-- AnythingLLM — приватная альтернатива ChatGPT, предлагающая бесплатную платформу для взаимодействия с различными форматами данных и ИИ-агентами, работающую без утечек данных и поддерживающую совместную работу. https://anythingllm.com/
+- AnythingLLM — настольный ИИ-чат и серверное приложение для Docker. Подключает локальные и облачные модели, поддерживает чат с документами через RAG и агентные сценарии. В Docker-версии доступны несколько пользователей и права доступа. https://anythingllm.com/ https://github.com/Mintplex-Labs/anything-llm
 - Jan — настольный ИИ-чат с открытым исходным кодом. Позволяет запускать модели локально и подключать облачные модели через API. https://www.jan.ai/
 - https://lite.koboldai.net/
 - https://github.com/josephgodwinkimani/openrouter-web
-- https://docs.openwebui.com/
 - https://lobechat.com
 
 ### ai-платформы для инференса (MAAS, Model-as-a-Service)
