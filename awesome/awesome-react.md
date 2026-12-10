@@ -155,6 +155,7 @@
     - Состояние
         - Adding Interactivity — обработка событий, снимки состояния, очередь обновлений и изменение объектов и массивов. https://react.dev/learn/adding-interactivity
         - Managing State — подъём состояния, его сохранение и сброс через `key`, совместная работа редьюсера и контекста. https://react.dev/learn/managing-state
+        - Preserving and Resetting State — интерактивные примеры того, как тип компонента, позиция в дереве и `key` влияют на сохранение и сброс локального состояния. Для проверки можно переставить строки списка с текстовыми полями и сравнить `key={index}` с `key={item.id}`. https://react.dev/learn/preserving-and-resetting-state
     - Интеграция с внешними системами
         - Escape Hatches — серия руководств про refs, работу с DOM, синхронизацию через эффекты и зависимости. https://react.dev/learn/escape-hatches
     - Хуки
@@ -331,6 +332,10 @@
     - React Best Practices to Improve Your Code https://medium.com/@onix_react/react-best-practices-to-improve-your-code-a4c68962d5dd
     - React Best Practices Every Developer Have to Follow in 2024 https://technostacks.com/blog/react-best-practices/
 - Архитектура
+    - Рендеринг
+        - Рендер и фиксация — официальное объяснение этапов обновления React. Показывает, когда вычисляется представление, какие изменения попадают в DOM при commit и когда браузер рисует результат. https://ru.react.dev/learn/render-and-commit
+        - React as a UI Runtime — Дэн Абрамов объясняет идентичность элементов и повторное использование DOM-узлов, от которого зависит сохранение фокуса, выделения и состояния. https://overreacted.io/react-as-a-ui-runtime/
+        - Build Your Own React — учебная реализация рендерера с деревом Fiber, фазами render и commit, сравнением дерева и хуками. https://pomb.us/build-your-own-react/
     - Остальное
         - Modularizing React Applications with Established UI Patterns https://martinfowler.com/articles/modularizing-react-apps.html
 - Таблицы
@@ -350,7 +355,7 @@
     - О дивный новый анимированный мир — ViewTransition в React — пример анимации списка задач через `<ViewTransition>`, `startTransition` и CSS. Код написан для Canary, API стабилен с React 19.3. https://habr.com/ru/articles/969464/
 - Серверный рендеринг
     - Server React DOM APIs — способы сгенерировать HTML на сервере, включая потоковую выдачу через Node.js Streams или Web Streams. https://react.dev/reference/react-dom/server
-    - hydrateRoot — подключение React к серверному HTML и диагностика расхождений при гидратации. https://react.dev/reference/react-dom/client/hydrateRoot
+    - hydrateRoot — подключение React к серверному HTML и диагностика расхождений при гидратации. Первый результат рендера на клиенте должен совпадать с серверной разметкой. https://react.dev/reference/react-dom/client/hydrateRoot
     - Partial Pre-rendering — пример предварительного рендера статической части страницы через `prerender` и продолжения рендера через `resume`. https://react.dev/blog/2025/10/01/react-19-2#partial-pre-rendering
     - browser — пример рендера браузерного компонента через `use(browser())` с резервным содержимым `Suspense` на сервере. https://react.dev/reference/react-dom/browser
 - React Server Components

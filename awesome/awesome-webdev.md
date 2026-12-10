@@ -488,6 +488,10 @@
    - Неизвестно полезный CSS https://habr.com/ru/companies/ruvds/articles/775986/
    - Inline markup and bidirectional text in HTML — статья W3C о вёрстке строк с разным направлением письма. На примерах объясняет `dir`, изоляцию фрагментов через `<bdi>` и принудительное направление через `<bdo>`. https://www.w3.org/International/articles/inline-bidi-markup/
    - BIDI (Unicode Bidirectional Algorithm) — введение на русском о том, как браузер определяет порядок отображения арабских и латинских букв, цифр и знаков препинания и как на него влияет базовое направление `dir`. https://habr.com/ru/articles/181123/
+- Рендеринг браузера
+   - Взгляд изнутри на современный веб-браузер (часть 3) — как Chrome строит DOM, вычисляет стили и раскладку, готовит инструкции отрисовки и собирает кадр. https://developer.chrome.com/blog/inside-browser-part3?hl=ru
+   - Как читать графики в Chrome DevTools Performance — разбор реальной трассировки, где видны пересчёт стилей, `Layout` и стек вызовов, приведший к принудительному пересчёту. https://habr.com/ru/articles/1107872/
+   - Forced reflow — пример, в котором чтение геометрии через `offsetWidth` после изменения DOM вызывает синхронный пересчёт раскладки, и объяснение предупреждения в Chrome DevTools. https://developer.chrome.com/docs/performance/insights/forced-reflow
 - Архитектура
    - Dependency Injection
       - Inversion of Control Containers and the Dependency Injection pattern https://www.martinfowler.com/articles/injection.html

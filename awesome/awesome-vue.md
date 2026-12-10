@@ -92,6 +92,9 @@
     - Vue 3: Почему `ref()` — это новая ссылка, а `reactive()` — обёртка? — разбор различий `ref()` и `reactive()` в Composition API: `.value`, `Proxy`, ссылочная семантика объектов, отсутствие копирования в `reactive()`, ошибки со сбросом форм и эталонными объектами. https://habr.com/ru/articles/920186/
     - Реактивность в Vue 3: `watch`, `watchEffect` и продвинутые техники — обзор системы реактивности Vue 3 через `Proxy`, сравнение `watch` и `watchEffect`, deep/immediate watchers, наблюдение за несколькими источниками, cleanup асинхронных эффектов, отладка и оптимизация производительности. https://skibardin.ru/reaktivnost-vue3-watch-watcheffect-prodvinutye-tehniki/
     - ReactiveEffect во Vue 3: что на самом деле исполняет вашу реактивность — разбор внутреннего исполнения реактивности Vue 3: `dep`, `track()`/`trigger()`, структура `target -> key -> dep`, жизненный цикл `ReactiveEffect`, `scheduler`, `stop()`, связь с `watchEffect`, `watch`, `computed`, render effect и `trackOpBits`. https://habr.com/ru/articles/996880/
+    - История одного архитектурного круга: реактивность Vue — развитие реактивности от первых версий Vue до Vapor. На примерах объясняет связь между состоянием и конкретным DOM-узлом и роль компилятора в точечных обновлениях. https://habr.com/ru/companies/first/articles/1069048/
+- Рендеринг
+    - Механизмы отрисовки Vue 3 — путь от шаблона до DOM, создание и обновление виртуальных узлов, кэширование статики, флаги патчей и уплощение дерева. https://ru.vuejs.org/guide/extras/rendering-mechanism.html
 - SFC
     - `<script setup>` | Vue.js — официальная русскоязычная документация по синтаксису `<script setup>` в однофайловых компонентах Vue: top-level bindings в шаблоне, `defineProps`, `defineEmits`, `defineModel`, `defineExpose`, `defineOptions`, `defineSlots`, TypeScript и ограничения макросов компилятора. https://ru.vuejs.org/api/sfc-script-setup
 - Teleport

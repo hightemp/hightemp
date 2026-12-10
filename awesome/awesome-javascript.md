@@ -558,6 +558,11 @@
 - Архитектура
   - Virtual DOM
     - Virtual DOM: что я понял после сотен проведенных собеседований — на примере кнопки объясняет, как строить интерфейс из состояния, сравнивать версии виртуального дерева и применять изменения к DOM. https://habr.com/ru/articles/1004312/
+    - VDOM своими руками — разбор собственной реализации с парсером HTML, сравнением виртуальных узлов и сборкой пакета изменений для DOM. https://habr.com/ru/articles/348378/
+    - A Virtual DOM in 200 Lines of JavaScript — реализация от структуры `VNode` до сравнения дочерних узлов по позиции и применения изменений к DOM. https://lazamar.github.io/virtual-dom/
+    - Virtual DOM Is Pure Overhead — Рич Харрис разбирает затраты на построение и сравнение виртуального дерева и объясняет, какую работу можно перенести в компилятор. https://svelte.dev/blog/virtual-dom-is-pure-overhead
+  - Сравнение фреймворков
+    - Что происходит внутри Angular и React при решении одних и тех же задач — сравнение рендеринга и обновления интерфейса на одинаковых примерах, включая асинхронную загрузку и отрисовку списков. https://habr.com/ru/companies/selectel/articles/965586/
   - Остальное
     - Как мы приготовили Feature-Sliced Design в VK https://habr.com/ru/companies/vk/articles/831148/
     - Feature-Sliced Design: The Best Frontend Architecture https://dev.to/m_midas/feature-sliced-design-the-best-frontend-architecture-4noj
