@@ -1804,7 +1804,15 @@ https://arxiv.org/pdf/2411.08804v1
         - Self-Host Kimi K2.6: Complete Guide to vLLM, SGLang & KTransformers Deployment — практический гайд по self-hosting open-source модели Kimi K2.6: hardware sizing для FP16/INT4, native QAT INT4, запуск через `vLLM`, `SGLang` и `KTransformers`, настройка `thinking`/`instant` режимов, cost break-even против API и production best practices. https://lushbinary.com/blog/kimi-k2-6-self-hosting-guide-vllm-sglang-ktransformers/
         - Open-source AI-modellen dichten de kloof: DeepSeek, Qwen3 en Llama 4 evenaren nu GPT-5 — обзор open-source LLM landscape за декабрь 2025 с акцентом на build-vs-buy для enterprise AI: сравнивает DeepSeek V3.2, Qwen3-235B, Llama 4 Scout и Mistral по benchmark parity, стоимости токенов, self-hosting требованиям и рискам vendor lock-in. https://introl.com/nl/blog/open-source-ai-models-december-2025
     - Инференс (Inference)
-        - Как запустить локально LLM, если её веса не помещаются в память — практический разбор послойного распределения инференса между компьютерами в локальной сети: объясняет зависимость генерации от пропускной способности памяти, небольшой объём межузловых передач, настройку `llama.cpp` RPC с `GGML_RPC` и автоматическое объединение узлов через EXO. https://habr.com/ru/articles/904172/
+        - llama.cpp
+            - Справка по параметрам
+                - Справочник по параметрам llama.cpp (llama cli, completion, server) — вводная статья с разделами `Common Params`, `Sampling Params`, `Speculative Params` и `Example-Specific Params`. Актуальную редакцию автор ведёт на GitHub. [Хабр](https://habr.com/ru/articles/1107998/) · [Справочник автора](https://github.com/peterplv/llama.cpp.help)
+                - Справка llama.cpp: основные команды и параметры — разбор `Common Params` для `llama-cli`, `llama-completion` и `llama-server`. Указаны синтаксис флагов, значения по умолчанию и переменные окружения, где они предусмотрены. https://habr.com/ru/articles/1108044/
+            - Практические руководства
+                - Параметры запуска и генерации в llama.cpp — настройка параллелизма, размеров батчей, распределения тензоров и спекулятивного декодирования в `llama-server`. Есть разбор сэмплирования и штрафов за повторы. https://obnimorda.ru/guides/llamacpp/config/
+                - llama.cpp: как установить и запустить модель (ITOQ, 2026) — запуск GGUF-модели через CLI и сервер, настройка контекста и выгрузки слоёв на GPU. Описано, как уменьшить потребление видеопамяти через квантование KV-кэша. https://itoq.ru/blog/llama-cpp-kak-ustanovit-i-zapustit-model
+        - Распределённый инференс
+            - Как запустить локально LLM, если её веса не помещаются в память — практический разбор послойного распределения инференса между компьютерами в локальной сети: объясняет зависимость генерации от пропускной способности памяти, небольшой объём межузловых передач, настройку `llama.cpp` RPC с `GGML_RPC` и автоматическое объединение узлов через EXO. https://habr.com/ru/articles/904172/
     - Протоколы и Интеграция (Protocols & Integration)
         - MCP (Model Context Protocol)
     - Оркестрация и Автоматизация (Orchestration & Automation)
