@@ -1661,6 +1661,7 @@ https://arxiv.org/pdf/2411.08804v1
         - Tokenization in large language models, explained https://seantrott.substack.com/p/tokenization-in-large-language-models
     - Инференс LLM и KV-cache
         - KV-Cache в LLM: разбираем инференс через 9 ключевых вопросов — технический разбор prefill/decode, расчёта памяти KV-cache, GQA, FlashAttention, PagedAttention, chunked prefill, prefix caching и production-метрик TTFT/ITL/throughput. https://habr.com/ru/articles/1021832/
+        - Сколько видеопамяти нужно LLM: считаем веса, KV-кэш и запас на одновременных пользователей — формулы оценки памяти под веса и KV-кэш с учётом квантования, длины контекста и числа параллельных запросов. Есть примеры для Llama и Qwen и проверка расчёта по логам vLLM. https://habr.com/ru/articles/1110210/
 
 - **Обучение и Тюнинг (Training & Tuning)** {#обучение-и-тюнинг}
     - Общее и Оптимизация обучения
