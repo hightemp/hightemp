@@ -120,6 +120,7 @@
 - https://playclassic.games — приличная библиотека компьютерных и консольных ретро-игр с удобным фильтром и тематическими подборками.
 - https://flashpointarchive.org — 170 000 спасённых Flash-игр. Достаточно скачать лёгкий (1,9 Мб) лаунчер – и любимые браузерные хиты снова с вами.
 - https://newgrounds.com/games/ — легенда браузер-гейминга всё ещё онлайн и предлагает горы годных инди-игр. Старички вроде Happy Wheels и Fancy Pants сохранены через Flash-эмуляцию.
+    - ZeroHook — open-source утилита для оптимизации производительности в играх (Windows, PowerShell, GPL-3.0): блокирует оверлейные DLL и Vulkan-слои (Steam, Discord, Epic, EA, Ubisoft, GOG, Overwolf, OBS, RivaTuner, NVIDIA, AMD и др.), телеметрию (включая NVIDIA DLSS-телеметрию), фоновые процессы/servicty/startup и RGB/материнские приложения, освобождая ресурсы ПК; встроенный live-детектор DLL-хуков, PC-диагностика (health check, DPC/latency, MSI Mode), ничего не удаляет и полностью обратимо (100% reversible, DW Defend-исключения). По бенчмаркам: 1% lows +4–8%, 0.1% lows +7–16%, средний FPS +1–8%, до 1.3 ГБ VRAM, +2–7 ГБ RAM при простое; в отдельных сценариях прирост FPS до 33%. https://github.com/GS-ZeroHook/ZeroHook
 
 ### Генераторы скриншота с кодом, с подсветкой
 
