@@ -7,3 +7,4 @@
 ### Иконки
 
 - Hugeicons — библиотека SVG-иконок для UI: 54 000+ Pro-иконок и 5 400+ free, 10 стилей, скачивание с сайта и пакеты для React, Vue, Svelte, Angular, React Native и Flutter; официальный монорепозиторий заменяет deprecated `hugeicons-react`. https://hugeicons.com/icons https://github.com/hugeicons/hugeicons
+- Icônes — самый удобный поисковик SVG-иконок: несколько десятков тысяч иконок из открытых библиотек (Iconify и др.) в одном месте; чтобы найти нужную, можно просто нарисовать её от руки в углу экрана — сервис подберёт похожие варианты; удобен дизайнерам и веб-разработчикам. https://icones.js.org/
