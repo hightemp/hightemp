@@ -160,6 +160,7 @@
       - Как устроены 4.6-битные сети: обучение — Smart Engines https://habr.com/ru/companies/smartengines/articles/823366/
       - Practical Quantization in PyTorch https://pytorch.org/blog/quantization-in-practice/
     - LLM
+      - Квантование в картинках: раскрываем тайны сжатия LLM — иллюстрированное объяснение числовых форматов, симметричного и асимметричного квантования, коэффициента масштаба и нулевой точки. Разбирает статическое и динамическое квантование, GPTQ и блочные кванты GGUF. https://habr.com/ru/companies/wunderfund/articles/950118/ · https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-quantization
       - Как квантовать LLM. Практическое руководство для начинающих https://habr.com/ru/articles/975468/
       - Разбираемся с суффиксами квантования LLM: что на самом деле значат Q4_K_M, Q6_K и Q8_0 https://habr.com/ru/articles/918936/
       - Квантизация LLM: как запихнуть 70B модель в свою видюху — Cloud.ru https://habr.com/ru/companies/cloud_ru/articles/1069004/
