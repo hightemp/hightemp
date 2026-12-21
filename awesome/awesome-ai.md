@@ -1429,6 +1429,7 @@ https://arxiv.org/pdf/2411.08804v1
 - Курс "Машинное обучение" на ФКН ВШЭ https://github.com/esokolov/ml-course-hse
 - Реализации LLaMa-3 с нуля https://github.com/naklecha/llama3-from-scratch
 - Материалы продвинутого Сколтеховского курса по трансформерам https://github.com/s-nlp/transformers-course
+- LLM Course 2026 (Helsinki-NLP) — бесплатные материалы 7-недельного курса Хельсинкского университета «Large Language Models and Generative AI for NLP» (5 ECTS, LDA-T318): устройство LLM и токенизаторов, обучение собственной небольшой модели, сравнение промптинга с дообучением (SFT, preference, verifiable rewards, LoRA), критическая оценка качества (включая многоязычную), сервинг/латентность/память, RAG и решение задач с инструментами, а также запуск нагрузки на HPC через Slurm; лекции, лабораторные работы и примеры кода. https://github.com/Helsinki-NLP/LLM-Course-2026
 - https://stepik.org/course/177280/
 - 🔥 **Учимся: 9 бесплатных курсов по ИИ от Google** — полный набор курсов от Google Cloud Skills Boost для изучения генеративного ИИ от основ до продвинутых тем:
   - **Введение в генеративный ИИ** https://www.cloudskillsboost.google/course_templates/536 — вводный курс по генИИ и инструментам Google Tools, которые помогут разрабатывать собственные приложения на основе генеративного ИИ
