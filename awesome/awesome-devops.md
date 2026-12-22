@@ -102,6 +102,7 @@
     - Make Your Own VPN - FreeBSD, Wireguard, Ipv6 and Ad-Blocking Included https://it-notes.dragas.net/2023/09/23/make-your-own-vpn-freebsd-wireguard-ipv6-and-ad-blocking-included/
 - SSH
     - Основное
+        - Enable SSH on Ubuntu Server (22.04, 24.04, 26.04) — установка OpenSSH, настройка UFW и диагностика подключения. На примерах объясняет различия между `ssh.service` и `ssh.socket` в Ubuntu LTS, включая применение нового порта при socket activation. https://readthemanual.co.uk/enable-ssh-ubuntu-server/
         - SSH: Best practices https://blog.0xbadc0de.be/archives/300
         - Secure Secure Shell https://blog.stribik.technology/2015/01/04/secure-secure-shell.html
     - ProxyJump
