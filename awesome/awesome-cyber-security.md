@@ -93,6 +93,9 @@
 
 ### Сетевая безопасность
 
+- Honeypots
+    - Cowrie — honeypot на Python для SSH и Telnet. Имитирует Unix-систему, регистрирует попытки подбора паролей и команды в оболочке, сохраняет записи сессий и журналы в JSON для анализа атак. https://github.com/cowrie/cowrie
+    - Beelzebub — фреймворк на Go для создания honeypot-сервисов SSH, HTTP, TCP, Telnet и MCP. Поддерживает правила в YAML, статические и генерируемые LLM ответы, журналирование взаимодействий, экспорт событий в RabbitMQ и метрики Prometheus. https://github.com/beelzebub-labs/beelzebub
 - Контроль доступа к портам
     - PortGuard - open-source решение для Single Packet Authorization / port knocking: держит сервисные порты закрытыми по умолчанию и временно открывает доступ только после валидного AES/GPG-подписанного SPA-пакета; сайт указывает клиенты для Windows, iOS/macOS и Android, а также Linux server packages. https://portguard.net
 - WiFi-аудит
