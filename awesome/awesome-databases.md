@@ -12,8 +12,11 @@
 - Репликация
     - **Spock** — расширение PostgreSQL для логической мульти-мастер репликации, поддерживающее PostgreSQL версии 15 и выше с автоматической репликацией DDL, разрешением конфликтов и возможностью создания кластеров с несколькими активными узлами записи. https://github.com/pgEdge/spock
 - Поиск
-    - pgsearch
+    - pg_search (PostgreSQL)
+        - ParadeDB — расширение PostgreSQL на Rust для полнотекстового, векторного и гибридного поиска. Поддерживает ранжирование BM25, фильтры, фасеты, агрегации и JOIN в SQL через `pg_search`. Community-версия распространяется под AGPL-3.0. https://github.com/paradedb/paradedb
         - Docker image with pg_search extension https://github.com/stephane-klein/pg_search_docker
+- Базы данных для телеметрии
+    - GreptimeDB — колоночная база данных на Rust для совместного хранения метрик, логов и трассировок в объектном хранилище. Поддерживает запросы SQL и PromQL, приём данных через OpenTelemetry, Prometheus Remote Write, Loki Push и Elasticsearch Bulk. https://github.com/GreptimeTeam/greptimedb
 - SQL-движки
     - Trino — распределённый движок SQL-запросов для больших данных (ранее PrestoSQL): один SQL-запрос умеет обращаться сразу ко многим источникам — PostgreSQL, MySQL, ClickHouse, Kafka, HDFS, S3 и др. — через коннекторы, без копирования данных; подходит для аналитики, объединения данных из разных хранилищ, ad-hoc запросов к озеру данных и как замена Presto. https://trino.io https://github.com/trinodb/trino
 - Клиенты БД

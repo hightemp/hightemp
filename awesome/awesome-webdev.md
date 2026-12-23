@@ -374,6 +374,8 @@
 - https://github.com/meilisearch/meilisearch
 - https://github.com/typesense/typesense
 - https://github.com/opensearch-project/OpenSearch https://opensearch.org/
+- Quickwit — распределённый поисковый движок на Rust для логов и трассировок. Хранит индексы в объектных хранилищах, поддерживает полнотекстовый поиск, агрегации, OpenTelemetry и часть API Elasticsearch/OpenSearch. https://github.com/quickwit-oss/quickwit
+- SeekStorm — библиотека и многопользовательский поисковый сервер на Rust для полнотекстового, векторного и гибридного поиска. Поддерживает BM25F, фильтры, фасеты со счётчиками, инкрементальную индексацию и REST API. https://github.com/SeekStorm/SeekStorm
 
 ### Движки для документации
 
