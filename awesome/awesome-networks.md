@@ -37,6 +37,7 @@
 ### Сетевые диагностические сервисы
 
 - CleanIP Claude AI IP Risk Check — проверяет сетевое окружение с точки зрения Claude: регион IP, тип и репутацию адреса, согласованность выходов Anthropic-доменов, WebRTC, DNS, IPv4/IPv6 и часовой пояс; итоговая оценка сторонняя и не является решением Anthropic. https://cleanip.io/en/claude
+- Net.Coffee Claude AI IP Risk Check — показывает параметры текущего подключения к Claude, включая внешний IP, регион, провайдера, ASN, тип сети, доступность доменов, DNS- и WebRTC-утечки. Формирует собственную оценку репутации IP (Trust Score). https://ip.net.coffee/claude/
 
 ### Полезные утилиты
 
