@@ -1384,6 +1384,7 @@
 - Форматы сериализации данных
   - Protocol Buffers
     - Golang Protocol Buffers data format tutorial https://programmer.ink/think/golang-protocol-buffers-data-format-tutorial.html
+    - Сериализация данных в Golang с Protobuf — введение в схемы `.proto`, нумерацию полей, `enum`, `map` и `oneof`. Есть примеры генерации Go-кода, `proto.Marshal` и `proto.Unmarshal`, сервера и клиента gRPC. Команды установки плагинов и генерации gRPC-кода в статье устарели. https://habr.com/ru/companies/otus/articles/784732/
 - Сеть
   - net
     - net/context
