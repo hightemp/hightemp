@@ -452,7 +452,7 @@
     - 1.24
       - Go 1.24 Released: Massive Optimizations & Key Upgrades! https://dev.to/leapcell/go-124-released-massive-optimizations-key-upgrades-1mbn
       - Introduction to Go 1.24: What’s New and Why It Matters https://medium.com/technogise/introduction-to-go-1-24-whats-new-and-why-it-matters-bd6fa0bc3b77
-      - Интерактивный тур по Go 1.24 https://habr.com/ru/companies/otus/articles/881708/
+      - Интерактивный тур по Go 1.24 (Антон Жиянов) — обзор изменений с примерами кода. Разобраны обобщённые псевдонимы типов, слабые указатели, Swiss Tables, `os.Root`, `testing.B.Loop` и `omitzero` для JSON. [Оригинал](https://antonz.org/go-1-24/) · [Перевод на Хабре](https://habr.com/ru/companies/otus/articles/881708/)
     - 1.23
       - Go 1.23 Iterators Tutorial https://tutorialedge.net/golang/go-123-iterators-tutorial/
       - The new maps and slices packages in Go 1.23: tour and examples https://www.dolthub.com/blog/2024-12-20-collection-functions-in-go-1-23/
