@@ -1619,6 +1619,7 @@
   - Go: Управление обработкой множественных ошибок https://habr.com/ru/companies/otus/articles/558404/
 - Транзакции
   - Database Transactions in Go with Layered Architecture https://threedots.tech/post/database-transactions-in-go
+  - SQL Transactions in Go: The Good Way — реализация `Transactor` для управления транзакциями из сервисного слоя. Показаны `WithinTransaction`, передача транзакции через `context.Context`, выбор между `*sql.DB` и `*sql.Tx` в репозитории и вложенные вызовы. https://blog.thibaut-rousseau.com/blog/sql-transactions-in-go-the-good-way/
 - Синхронизация
   - CRDT (Conflict-free Replicated Data Type)
     - Как реализовать CRDT-структуры в Go для офлайн-режима https://habr.com/ru/companies/otus/articles/956978/
