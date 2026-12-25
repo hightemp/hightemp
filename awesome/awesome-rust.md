@@ -1126,6 +1126,14 @@
     - Anti-patterns https://rust-unofficial.github.io/patterns/anti_patterns/
 - Примеры приложений
   - Rust: пример консольной программы ввода/вывода https://microsin.net/programming/pc/rust-io-project-building-a-command-line-program.html
+  - hecto: Build Your Own Text Editor in Rust — серия из семи глав по созданию терминального текстового редактора на Rust по мотивам Kilo. От работы с терминалом в raw mode и отображения файла до редактирования, поиска и подсветки синтаксиса. https://philippflenker.com/hecto/
+  - hecto, Chapter 1: Setup — установка Rust через `rustup`, знакомство с `main` и сборка проекта с помощью Cargo. https://philippflenker.com/hecto-chapter-1/
+  - hecto, Chapter 2: Entering Raw Mode — включение и отключение raw mode через `crossterm` для обработки отдельных нажатий клавиш. https://philippflenker.com/hecto-chapter-2/
+  - hecto, Chapter 3: Raw Input and Output — обработка событий клавиатуры, обновление экрана и перемещение курсора в терминале. https://philippflenker.com/hecto-chapter-3/
+  - hecto, Chapter 4: A Text Viewer — открытие файла, представление строк и графем, прокрутка и отображение видимой области текста. https://philippflenker.com/hecto-chapter-4/
+  - hecto, Chapter 5: A Text Editor — вставка и удаление текста, переносы строк, сохранение файла и учёт несохранённых изменений. https://philippflenker.com/hecto-chapter-5/
+  - hecto, Chapter 6: Search — ввод поискового запроса, навигация по совпадениям и преобразование байтовых смещений в позиции графем. https://philippflenker.com/hecto-chapter-6/
+  - hecto, Chapter 7: Syntax Highlighting — раскраска текста, подсветка синтаксиса Rust и хранение состояния между строками для многострочных комментариев. https://philippflenker.com/hecto-chapter-7/
   - Rust: проект многопоточного web-сервера https://microsin.net/programming/pc/rust-final-project-building-multithreaded-web-server.html
   - A Basic Algo Trading System In Rust: Part I https://medium.com/rustaceans/a-basic-algo-trading-system-in-rust-26a1c5488d47
   - Build your own SQLite, Part 1: Listing tables https://blog.sylver.dev/build-your-own-sqlite-part-1-listing-tables
