@@ -744,6 +744,8 @@
         - Reflections in Go https://go101.org/article/reflection.html
       - reflect.Value
         - Как устроен reflect.Value и что происходит, когда вы вызываете .Field(i) https://habr.com/ru/companies/otus/articles/913690/
+      - Практические примеры
+        - Write Your Own json.Unmarshal — пошаговая реализация заполнения структур Go из параметров URL и других источников через `reflect`. Разобраны теги `json`, вложенные структуры, указатели, `encoding.TextUnmarshaler` и кэширование функций заполнения для рекурсивных типов. https://stuff.narf.zone/posts/unmarshal/
     - sync
       - Основное
         - Sync Package: What Are New Features in Golang sync.Once? https://reliasoftware.com/blog/new-features-in-golang-sync-once
