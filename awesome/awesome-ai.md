@@ -1984,6 +1984,7 @@ https://www.sackett.net/The-Spike.pdf
     - Визуализация внимания, сердце трансформера   https://youtu.be/eMlx5fFNoYc
     - LLM и GPT — как работают большие языковые модели https://youtu.be/wjZofJX0v4M
 - Лекции
+    - AI Engineer Talks — библиотека лекций по ИИ от ведущих специалистов (OpenAI, Anthropic и др.): 1467 докладов про агентов, инфраструктуру и другие темы; к каждому — исходное видео, полная расшифровка, краткая аннотация, разбор по главам и слайды презентации; поиск по темам, спикерам и ивентам. https://ai.engineer/talks
     - Important Trends in AI: How Did We Get Here, What Can We Do Now, and Where Are We Headed? — доклад Джеффа Дина на Princeton CS Distinguished Colloquium 10 февраля 2026 года об истории развития AI, современных возможностях и дальнейших направлениях. https://www.youtube.com/watch?v=UTTeXZrpMR0
     - Лекция (https://www.youtube.com/watch?v=4W3MQkApH9Y) «RLHF Intro: from Zero to Aligned Intelligent Systems» в рамках DataFest 2023 (была признана лучей лекцией ODS в 2023
     - Лекция про языковые модели, основанные на принципе поиска ближайших соседей: часть 1 (https://www.youtube.com/watch?v=9XfBWyDw2LQ), часть 2 (https://www.youtube.com/watch?v=3XouFoBV0Q8);
