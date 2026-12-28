@@ -22,6 +22,8 @@
 
 ### Репозитории
 
+- Фреймворки плагинов
+    - LiteLoaderCC — фреймворк для загрузки и управления плагинами Claude Desktop на Windows, macOS и Linux. Встроенный Anti Check показывает локальные параметры устройства. Дополнительные плагины добавляют просмотр сетевых запросов и DevTools. Установщик изменяет файлы приложения, а плагины работают с правами его основного процесса. https://github.com/LiteLoaderCC/LiteloaderCC
 - Внутреннее устройство Claude Code
     - Tengu Decoded — независимый архив разбора бинарных сборок Claude Code для Linux. По версиям сопоставляет события телеметрии, идентификаторы устройства, флаги функций и архитектуру CLI. В репозитории есть отчёты, структурированные данные и сравнения версий. https://github.com/wtfwhs/tengu-decoded
 - Оркестрация агентов
@@ -75,6 +77,7 @@
 ### Безопасность
 
 - Claude Code Security Reviewer — инструмент для автоматической проверки безопасности кода и выявления уязвимостей, созданный компанией Anthropic. https://www.anthropic.com/news/automate-security-reviews-with-claude-code https://github.com/anthropics/claude-code-security-review
+- Claude Cage — настольное приложение для запуска Claude Code и Claude Desktop в изолированном окружении Debian 13. Объединяет терминал, браузер и редактор, позволяет выбирать общие папки проекта и подтверждать доступ MCP-плагинов к ресурсам хоста. Поддерживает macOS, Windows и Linux. [Репозиторий проекта](https://github.com/Lee-xeo/Claude-Cage) · [Независимый обзор](https://claudecage.com/)
 
 ### Карьера; Job Search
 
