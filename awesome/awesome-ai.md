@@ -607,7 +607,7 @@
 
 ### Креативные AI-платформы
 
-- Mago Studio — open-source AI-видеостудия для Windows, macOS и Linux (AGPL-3.0-only): Director создаёт сцены из сценария с персонажами и раскадровками, Transform стилизует исходное видео, заменяет персонажей и освещение, редактирует маски и диапазоны кадров; есть монтажная шкала и версии результатов. Локальный рендеринг через ComfyUI и MiniMax H3 без аккаунта либо платный Mago Cloud; Windows-мастер устанавливает модели автоматически, на Linux/macOS нужен свой ComfyUI. https://github.com/MagoStudio/MagoStudio https://www.mago.studio/download
+- Mago Studio — open-source AI-видеостудия для Windows, macOS и Linux (AGPL-3.0-only): Director создаёт сцены из сценария с персонажами и раскадровками, Transform стилизует исходное видео, заменяет персонажей и освещение, редактирует маски и диапазоны кадров; есть монтажная шкала и версии результатов. Для видео используется MiniMax H3, для генерации/редактирования картинок — Qwen Image/Edit и Flux. Каждый результат сохраняется вместе с моделью, промптом, сидом и настройками, чтобы их можно было переиспользовать для следующих генераций. Локальный рендеринг через ComfyUI (MiniMax H3 + Qwen/Flux) без аккаунта либо платный Mago Cloud; Windows-мастер устанавливает модели автоматически, на Linux/macOS нужен свой ComfyUI. https://github.com/MagoStudio/MagoStudio https://www.mago.studio/download
 - Phygital Plus — платформа для визуальных создателей и дизайнерских команд, объединяющая 30+ AI-инструментов в одном веб-приложении. https://phygital.plus/
 - Open Generative AI — open-source desktop/self-hosted студия (MIT) для генерации изображений, видео и lip-sync, альтернатива Higgsfield: облачные модели через MuAPI, а в desktop-приложении также локальные изображения через sd.cpp и видео через отдельно установленный Wan2GP; поддерживает автоматизацию через Generative-Media-Skills. Облачная генерация оплачивается отдельно. https://github.com/Anil-matcha/Open-Generative-AI
 - OpenField — open-source альтернатива Higgsfield (MIT): Cinema Studio, пресеты камеры, постоянные персонажи, AI-режиссёр, CLI, web/Electron-интерфейс и MCP; генерация через собственные API-ключи fal/Replicate или custom backend, облачные вызовы оплачиваются отдельно. https://github.com/VedSoni-dev/openfield
@@ -1431,6 +1431,10 @@ https://arxiv.org/pdf/2411.08804v1
 - Машинное обучение (курс лекций, К.В.Воронцов) http://www.machinelearning.ru/wiki/index.php?title=Машинное_обучение_%28курс_лекций%2C_К.В.Воронцов%29
 - NLP Course | For You, Lena Voita https://lena-voita.github.io/nlp_course.html
 - Курс "Машинное обучение" на ФКН ВШЭ https://github.com/esokolov/ml-course-hse
+- Основы статистики (Stepik) — бесплатный вводный курс по базовой статистике, подходит как подготовка перед изучением машинного обучения. https://stepik.org/course/76/
+- Курс по машинному обучению. Проект «ИИ Старт» (Stepik) — базовый онлайн-курс по ML от проекта «ИИ Старт». https://stepik.org/course/125587/
+- Курс по машинному обучению «ИИ Старт» — продвинутый уровень (Stepik) — продолжение базового курса проекта «ИИ Старт» для более продвинутого уровня. https://stepik.org/course/134942/
+- Сириус.Курсы: Навигатор по искусственному интеллекту — онлайн-школа Образовательного центра «Сириус» с бесплатными курсами по ИИ и смежным дисциплинам (математика, программирование): выбор программ, онлайн-курсы и 18+ курсов по ИИ для школьников и увлекающихся. https://edu.sirius.online/ai-navigator/
 - Реализации LLaMa-3 с нуля https://github.com/naklecha/llama3-from-scratch
 - Материалы продвинутого Сколтеховского курса по трансформерам https://github.com/s-nlp/transformers-course
 - LLM Course 2026 (Helsinki-NLP) — бесплатные материалы 7-недельного курса Хельсинкского университета «Large Language Models and Generative AI for NLP» (5 ECTS, LDA-T318): устройство LLM и токенизаторов, обучение собственной небольшой модели, сравнение промптинга с дообучением (SFT, preference, verifiable rewards, LoRA), критическая оценка качества (включая многоязычную), сервинг/латентность/память, RAG и решение задач с инструментами, а также запуск нагрузки на HPC через Slurm; лекции, лабораторные работы и примеры кода. https://github.com/Helsinki-NLP/LLM-Course-2026
@@ -1984,6 +1988,7 @@ https://www.sackett.net/The-Spike.pdf
     - Визуализация внимания, сердце трансформера   https://youtu.be/eMlx5fFNoYc
     - LLM и GPT — как работают большие языковые модели https://youtu.be/wjZofJX0v4M
 - Лекции
+    - AI Engineer Talks — библиотека лекций по ИИ от ведущих специалистов (OpenAI, Anthropic и др.): 1467 докладов про агентов, инфраструктуру и другие темы; к каждому — исходное видео, полная расшифровка, краткая аннотация, разбор по главам и слайды презентации; поиск по темам, спикерам и ивентам. https://ai.engineer/talks
     - Important Trends in AI: How Did We Get Here, What Can We Do Now, and Where Are We Headed? — доклад Джеффа Дина на Princeton CS Distinguished Colloquium 10 февраля 2026 года об истории развития AI, современных возможностях и дальнейших направлениях. https://www.youtube.com/watch?v=UTTeXZrpMR0
     - Лекция (https://www.youtube.com/watch?v=4W3MQkApH9Y) «RLHF Intro: from Zero to Aligned Intelligent Systems» в рамках DataFest 2023 (была признана лучей лекцией ODS в 2023
     - Лекция про языковые модели, основанные на принципе поиска ближайших соседей: часть 1 (https://www.youtube.com/watch?v=9XfBWyDw2LQ), часть 2 (https://www.youtube.com/watch?v=3XouFoBV0Q8);

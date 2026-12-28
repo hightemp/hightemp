@@ -16,6 +16,8 @@
         - `apt-get install silversearcher-ag`
 - NixOs
     - https://github.com/nix-community/nixos-anywhere
+- Запуск Windows-приложений на Linux (Wine/LGPL)
+    - Neutron — движок совместимости на базе патченного Wine для запуска Adobe Creative Cloud и других Windows creative-приложений на Linux (Premiere Pro, After Effects, Photoshop, Lightroom Classic, Illustrator, InDesign, Audition, Media Encoder, DaVinci Resolve, VEGAS Pro, Pro Tools, Media Composer, FL Studio, Ableton Live, Toon Boom Harmony): GPU-ускорение (Vulkan · CUDA · NVENC), работает на NVIDIA/AMD/Intel GPU (AMD-видеокартам для Photoshop/Premiere нужен ROCm OpenCL, Intel — OpenCL runtime), beta-статус; требуется собственная лицензионная копия Adobe-софта. Внимание: официально распространяется только через официальный GitHub-репозиторий или сайт — поддельная копия репозитория раздаёт malware. LGPL-2.1+. https://neutronproject.org/ https://github.com/Nico-LaFoucate/Neutron
 
 ### Пакетные менеджеры
 
