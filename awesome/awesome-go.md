@@ -1276,41 +1276,57 @@
 - Syscall
   - Syscall и cgo в Go https://habr.com/ru/companies/otus/articles/886062/
 - Примеры создания приложения или сервиса, Примеры приложений
-  - Разработка менеджера закачек на GO https://habr.com/ru/articles/267943/
-  - How to Easily Handle 200k RPS with Golang https://medium.com/@nikitaburov/how-to-easily-handle-200k-rps-with-golang-8b62967a01dd
-  - Создание микросервисного приложения на Go по принципу CQRS https://sefus.ru/go-microservices-cqrs-docker/
-  - Modern Web Development with Go: A Lightweight Alternative to React SSR https://engineering.turistikrota.com/modern-web-development-with-go-a-lightweight-alternative-to-react-ssr-cccce8631773
-  - Creating a Chat Application with Go, Gorilla WebSocket, and jQuery https://arya2004.hashnode.dev/creating-chat-application-go-gorilla-websocket-jquery
-  - Делаем форму обратного звонка: лендинг, Go и SMS-уведомления https://habr.com/ru/companies/ru_mts/articles/856232/
-  - Building Scalable Web Applications with React and Golang: Best Practices https://www.dhiwise.com/post/building-scalable-web-applications-with-react-and-golang
-  - Create a Full-Stack App With Go and React https://blog.jetbrains.com/go/2024/11/04/create-a-full-stack-app-with-go-and-react/
-  - Building a CRUD gRPC Service with Go https://medium.com/@erwindev/building-a-crud-grpc-service-with-go-8ea99fba4ba8
-  - Пример простейшей key-value СУБД на основе Badger https://eax.me/golang-badger/
-  - MonKafka: Building a Kafka Broker from Scratch — создание минимального брокера сообщений на Go. Автор разбирает бинарный протокол Kafka поверх TCP, последовательность `ApiVersions`, `Metadata` и `CreateTopics` при создании топика, декодирование запросов и сериализацию ответов. https://cefboud.com/posts/monkafka/
-  - Пишем веб сервис на Go (часть первая) (2014) https://habr.com/ru/articles/208680/
-  - Как создать систему страшных звонков на Хэллоуин на Go и Exolve Voice API https://habr.com/ru/companies/exolve/articles/853952/
-  - Альтернативный сервис оплаты в приложениях и играх https://kovardin.ru/articles/miniservices/payments/
-  - Приложение на Go шаг за шагом. Часть первая: скелет, НТТР-сервер и конфигурация https://habr.com/ru/companies/yandex_praktikum/articles/854482/
-  - Escape JavaScript hell and write everything in Go https://oblivion.keyruu.de/Web-Development/Everything-in-Go
-  - Golang Project with Kafka, MongoDB, Using Hexagonal Architecture https://medium.com/@mike_polo/creating-a-golang-project-with-kafka-mongodb-using-hexagonal-architecture-e4bd54d12347
-  - Learn the Basics of Go by Building a Full Stack Web App with React and Go https://www.freecodecamp.org/news/learn-the-basics-of-go-by-building-a-full-stack-web-app-with-react-and-go/
-  - How I write HTTP services in Go after 13 years https://grafana.com/blog/2024/02/09/how-i-write-http-services-in-go-after-13-years/
-  - Deploying a Golang RESTful API with Gin, SQLC and PostgreSQL https://dev.to/geoff89/deploying-a-golang-restful-api-with-gin-sqlc-and-postgresql-1lbl
-  - Разработка веб-серверов на Go https://tproger.ru/translations/go-web-server
-  - Создание веб-приложения с помощью Go и React https://bestcode.su/frontend/sozdanie-veb-prilozheniya-s-pomoschyu-go-i-react/
-  - Creating a Simple Web Application with HTML Templates(Part-15) https://medium.com/@kamruljpi/creating-a-simple-web-application-with-html-templates-part-15-d47490bcdbed
-  - Writing Web Applications https://go.dev/doc/articles/wiki/
-  - How to build a fullstack application with Go, Templ, and HTMX https://dev.to/hackmamba/how-to-build-a-fullstack-application-with-go-templ-and-htmx-4444
-  - Шаблон Go-микросервиса для начинающих от .NET разработчика. Часть 2 https://habr.com/ru/articles/820385/
-  - Consuming A RESTful API With Go https://tutorialedge.net/golang/consuming-restful-api-with-go/
-  - Go and MongoDB: Building a CRUD API from Scratch https://dev.to/aquibpy/go-and-mongodb-building-a-crud-api-from-scratch-10p6
-  - Let’s Build a Movie API With Separated Layered Architecture Using Go https://betterprogramming.pub/lets-build-a-movie-api-with-clean-architecture-ef1f555b563d
-  - Go and Gin - Building a Task Manager REST API https://bytegoblin.io/blog/mastering-rest-apis-with-the-go-gin-framework.mdx
-  - Deep Dive into Go: Crafting a CRUD RESTful API Without Frameworks https://medium.com/@bensatriya3/deep-dive-into-go-crafting-a-crud-restful-api-without-frameworks-920cd6eab3be
-  - Build Your Own SMTP Server in Go https://valyent.substack.com/p/build-your-own-smtp-server-in-go
-    - Пишем свой SMTP сервер на Go https://kovardin.ru/articles/go/smtp-server/
-  - Как создать простой планировщик событий в Go https://vk.com/@nuancesprog-kak-sozdat-prostoi-planirovschik-sobytii-v-go
-  - Пишем сервис на Go для Kubernetes https://otus.ru/nest/post/1389/
+  - Веб-приложения
+    - Modern Web Development with Go: A Lightweight Alternative to React SSR https://engineering.turistikrota.com/modern-web-development-with-go-a-lightweight-alternative-to-react-ssr-cccce8631773
+    - Building Scalable Web Applications with React and Golang: Best Practices https://www.dhiwise.com/post/building-scalable-web-applications-with-react-and-golang
+    - Create a Full-Stack App With Go and React https://blog.jetbrains.com/go/2024/11/04/create-a-full-stack-app-with-go-and-react/
+    - Escape JavaScript hell and write everything in Go https://oblivion.keyruu.de/Web-Development/Everything-in-Go
+    - Learn the Basics of Go by Building a Full Stack Web App with React and Go https://www.freecodecamp.org/news/learn-the-basics-of-go-by-building-a-full-stack-web-app-with-react-and-go/
+    - Создание веб-приложения с помощью Go и React https://bestcode.su/frontend/sozdanie-veb-prilozheniya-s-pomoschyu-go-i-react/
+    - Creating a Simple Web Application with HTML Templates(Part-15) https://medium.com/@kamruljpi/creating-a-simple-web-application-with-html-templates-part-15-d47490bcdbed
+    - Writing Web Applications https://go.dev/doc/articles/wiki/
+    - How to build a fullstack application with Go, Templ, and HTMX https://dev.to/hackmamba/how-to-build-a-fullstack-application-with-go-templ-and-htmx-4444
+  - HTTP-серверы
+    - How to Easily Handle 200k RPS with Golang https://medium.com/@nikitaburov/how-to-easily-handle-200k-rps-with-golang-8b62967a01dd
+    - Пишем веб сервис на Go (часть первая) (2014) https://habr.com/ru/articles/208680/
+    - Приложение на Go шаг за шагом. Часть первая: скелет, НТТР-сервер и конфигурация https://habr.com/ru/companies/yandex_praktikum/articles/854482/
+    - How I write HTTP services in Go after 13 years https://grafana.com/blog/2024/02/09/how-i-write-http-services-in-go-after-13-years/
+    - Разработка веб-серверов на Go https://tproger.ru/translations/go-web-server
+    - Пишем сервис на Go для Kubernetes https://otus.ru/nest/post/1389/
+  - API
+    - REST API
+      - Deploying a Golang RESTful API with Gin, SQLC and PostgreSQL https://dev.to/geoff89/deploying-a-golang-restful-api-with-gin-sqlc-and-postgresql-1lbl
+      - Go and MongoDB: Building a CRUD API from Scratch https://dev.to/aquibpy/go-and-mongodb-building-a-crud-api-from-scratch-10p6
+      - Let’s Build a Movie API With Separated Layered Architecture Using Go https://betterprogramming.pub/lets-build-a-movie-api-with-clean-architecture-ef1f555b563d
+      - Go and Gin - Building a Task Manager REST API https://bytegoblin.io/blog/mastering-rest-apis-with-the-go-gin-framework.mdx
+      - Deep Dive into Go: Crafting a CRUD RESTful API Without Frameworks https://medium.com/@bensatriya3/deep-dive-into-go-crafting-a-crud-restful-api-without-frameworks-920cd6eab3be
+    - gRPC
+      - Building a CRUD gRPC Service with Go https://medium.com/@erwindev/building-a-crud-grpc-service-with-go-8ea99fba4ba8
+    - Клиенты REST API
+      - Consuming A RESTful API With Go https://tutorialedge.net/golang/consuming-restful-api-with-go/
+  - Микросервисы
+    - Создание микросервисного приложения на Go по принципу CQRS https://sefus.ru/go-microservices-cqrs-docker/
+    - Golang Project with Kafka, MongoDB, Using Hexagonal Architecture https://medium.com/@mike_polo/creating-a-golang-project-with-kafka-mongodb-using-hexagonal-architecture-e4bd54d12347
+    - Шаблон Go-микросервиса для начинающих от .NET разработчика. Часть 2 https://habr.com/ru/articles/820385/
+  - Брокеры сообщений
+    - MonKafka: Building a Kafka Broker from Scratch — создание минимального брокера сообщений на Go. Автор разбирает бинарный протокол Kafka поверх TCP, последовательность `ApiVersions`, `Metadata` и `CreateTopics` при создании топика, декодирование запросов и сериализацию ответов. https://cefboud.com/posts/monkafka/
+  - Хранилища данных
+    - Пример простейшей key-value СУБД на основе Badger https://eax.me/golang-badger/
+  - Сервисы связи
+    - Чаты
+      - Creating a Chat Application with Go, Gorilla WebSocket, and jQuery https://arya2004.hashnode.dev/creating-chat-application-go-gorilla-websocket-jquery
+    - Телефония
+      - Делаем форму обратного звонка: лендинг, Go и SMS-уведомления https://habr.com/ru/companies/ru_mts/articles/856232/
+      - Как создать систему страшных звонков на Хэллоуин на Go и Exolve Voice API https://habr.com/ru/companies/exolve/articles/853952/
+    - SMTP-серверы
+      - Build Your Own SMTP Server in Go https://valyent.substack.com/p/build-your-own-smtp-server-in-go
+        - Пишем свой SMTP сервер на Go https://kovardin.ru/articles/go/smtp-server/
+  - Платёжные сервисы
+    - Альтернативный сервис оплаты в приложениях и играх https://kovardin.ru/articles/miniservices/payments/
+  - Планировщики
+    - Как создать простой планировщик событий в Go https://vk.com/@nuancesprog-kak-sozdat-prostoi-planirovschik-sobytii-v-go
+  - Менеджеры закачек
+    - Разработка менеджера закачек на GO https://habr.com/ru/articles/267943/
 - Кэширование
   - Основное
     - [По полочкам] Кэширование https://habr.com/ru/articles/734660/
