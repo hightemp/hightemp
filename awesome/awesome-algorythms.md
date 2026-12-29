@@ -28,6 +28,11 @@
 - Двоичный поиск
 - Интерполяционный поиск; interpolation search
 
+### Видео
+
+- Сжатие данных
+    - Data Compression (Summer 2023) — Lecture 11: DEFLATE (gzip). Bill Bird разбирает структуру файла gzip, ссылки LZSS и блоки DEFLATE с фиксированными и динамическими кодами Хаффмана. Полный пример блока с динамическими кодами начинается на 2:13:15. https://www.youtube.com/watch?v=SJPvNi4HrWQ
+
 ### Блоги
 
 - https://labuladong.gitbook.io/algo-en
