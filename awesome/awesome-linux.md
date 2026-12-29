@@ -610,6 +610,8 @@
         - nftables https://documentation.ubuntu.com/security/security-features/network/firewall/nftables/
 - Сеть, network
     - Основное
+    - Сетевые пространства имён
+        - NetNS: виртуальные сетевые среды Linux — практическое введение в `ip netns`. Автор создаёт два сетевых пространства имён, соединяет их парой `veth`, назначает IP-адреса и настраивает маршрутизацию от хоста через промежуточный namespace. Связность проверяется через `ping`. https://soft-setup.ru/netns-virtualnye-setevye-sredy-linux/
     - Количество соединений
         - What limits the maximum number of connections on a Linux server? https://betterstack.com/community/questions/what-limits-the-maximum-number-of-connections-on-linux-server/
         - Maximize your concurrent web server connections https://wakatime.com/blog/47-maximize-your-concurrent-web-server-connections
