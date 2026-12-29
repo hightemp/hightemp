@@ -23,7 +23,7 @@
 - [Stitcher Mail](https://stitcher.io/signup)
 - [Awesome PHP Newsletter](https://php.libhunt.com/newsletter)
 - [JetBrains - PHP Annotated Monthly](https://blog.jetbrains.com/phpstorm/category/php-annotated-monthly/)
-- [PHP’s internals](https://externals.io/)
+- Externals — веб-интерфейс публичной рассылки PHP Internals. Здесь можно читать обсуждения изменений языка и отслеживать этапы обсуждения и голосования по PHP RFC. https://externals.io/
 - [PHP-Digest by Roman Pronsky](https://habr.com/ru/users/pronskiy/posts/) (russian)
 - [List of PHP blogs](https://github.com/simon-schubert/devpunk)
 - [PHP Conferences around the world](https://www.php.net/conferences/index.php)
