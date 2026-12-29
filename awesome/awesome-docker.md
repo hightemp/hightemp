@@ -69,6 +69,7 @@
     - Chapter 12: Troubleshooting and Debugging with Docker https://praneethreddybilakanti.medium.com/chapter-12-troubleshooting-and-debugging-with-docker-0a37b6d47d38
     - 13 Ways to Troubleshoot Docker Faster in 2024 https://overcast.blog/13-ways-to-troubleshoot-docker-faster-in-2024-5b064c20c9e2
 - Network
+    - Как работает сеть в контейнерах: Docker Bridge с нуля — перевод практического разбора Ивана Величко. Автор вручную строит сеть контейнеров на одном Linux-хосте с помощью `netns`, пар `veth` и моста, затем объясняет маршрутизацию, NAT и публикацию портов через `iptables`. https://habr.com/ru/articles/790212/
     - Compose Create Networks In Docker Compose https://www.warp.dev/terminus/docker-compose-networks
     - Доступ http из одного проекта docker-compose к другому https://itelmenko.ru/devops/docker-composer-2-project-network/
     - Chap-14: Docker Networking with Docker Compose: Example and Configuration https://medium.com/@maheshwar.ramkrushna/chap-13-docker-networking-with-docker-compose-example-and-configuration-cc5a8b2bdb2b
