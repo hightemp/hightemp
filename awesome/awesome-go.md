@@ -1286,6 +1286,7 @@
   - Create a Full-Stack App With Go and React https://blog.jetbrains.com/go/2024/11/04/create-a-full-stack-app-with-go-and-react/
   - Building a CRUD gRPC Service with Go https://medium.com/@erwindev/building-a-crud-grpc-service-with-go-8ea99fba4ba8
   - Пример простейшей key-value СУБД на основе Badger https://eax.me/golang-badger/
+  - MonKafka: Building a Kafka Broker from Scratch — создание минимального брокера сообщений на Go. Автор разбирает бинарный протокол Kafka поверх TCP, последовательность `ApiVersions`, `Metadata` и `CreateTopics` при создании топика, декодирование запросов и сериализацию ответов. https://cefboud.com/posts/monkafka/
   - Пишем веб сервис на Go (часть первая) (2014) https://habr.com/ru/articles/208680/
   - Как создать систему страшных звонков на Хэллоуин на Go и Exolve Voice API https://habr.com/ru/companies/exolve/articles/853952/
   - Альтернативный сервис оплаты в приложениях и играх https://kovardin.ru/articles/miniservices/payments/
