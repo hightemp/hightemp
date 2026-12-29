@@ -16,6 +16,8 @@
     - Сложение двух чисел с плавающей запятой без потери точности https://habr.com/ru/articles/523654/
 - Процедурные шумы
     - Perlin Noise: A Procedural Generation Algorithm — разбор improved Perlin noise: permutation table, градиенты, fade-функция, интерполяция, генерация текстур и карт высот, а также fractal Brownian motion. https://rtouti.github.io/graphics/perlin-noise-algorithm
+- Сжатие данных
+    - Taking a Look at Compression Algorithms — разбор сжатия без потерь на примерах gzip (DEFLATE), Snappy, LZ4 и Zstandard. Автор объясняет скользящее окно LZ77, кодирование Хаффмана и устройство сжатых блоков. Для Zstandard даёт краткое введение в FSE и обучаемые словари. Приводит замеры степени сжатия и скорости сжатия и распаковки. https://cefboud.com/posts/compression/
 - Расстояние Хэмминга
 - Расстояние Левенштейна
 - Алгоритм Кнута-Морриса-Пратта
