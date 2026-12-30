@@ -1,2 +1,3 @@
 - xeon E5-2690 v4 + 128 gb ddr-4 ecc + gtx 5060 ti 16 gb + nvme ssd
 - IBM AC922; 6 * V100
+    - https://www.avito.ru/moskva/nastolnye_kompyutery/server_ibm_ac922_na_v100_16gb_pod_tyazhelye_llm_ai_8456679829
