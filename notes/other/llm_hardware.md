@@ -1,1 +1,2 @@
 - xeon E5-2690 v4 + 128 gb ddr-4 ecc + gtx 5060 ti 16 gb + nvme ssd
+- IBM AC922; 6 * V100
