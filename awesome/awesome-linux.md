@@ -115,6 +115,7 @@
 - Muon SSH Terminal/SFTP Client (Formerly Snowflake) https://github.com/devlinx9/muon-ssh
 - electerm Open-sourced terminal/ssh/telnet/serialport/RDP/VNC/sftp client(linux, mac, win). https://github.com/electerm/electerm
 - Ásbrú Connection Manager is a user interface that helps organizing remote terminal sessions and automating repetitive tasks https://www.asbru-cm.net/ https://github.com/asbru-cm/asbru-cm
+- MyXterm — бесплатный open-source SSH-клиент и менеджер подключений на Rust (macOS, Windows, Linux; Apache-2.0, стабильный v1.0): SSH, SFTP, FTP, S3, RDP (в т.ч. через gateway и на нескольких мониторах), VNC, Telnet и serial во вкладках одного окна, туннели, контейнеры, tmux, host monitor; импорт подключений из MobaXterm, PuTTY и SecureCRT. Открытая альтернатива MobaXterm, работающая нативно на Mac и Linux. Безопасен by design: у каждой удалённой панели есть несъёмная полоса идентичности (хост, хмельные переходы, окружение), смена host key — жёсткая остановка; локальный-first (без аккаунтов, телеметрии и облака, секреты только в OS keychain), ~4 900 автотестов в CI, GPU-рендер терминала. Есть пакеты для Homebrew (macOS), Scoop/Chocolatey/Microsoft Store (Windows) и AUR `yay -S myxterm` (Arch). https://github.com/adramelech/MyXterm https://myxterm.org/download
 
 ### Шпаргалки; Cheatsheet
 
